@@ -1,0 +1,4 @@
+1. Creamos dos activities con fragments y a continuación desarrollamos los layouts.
+2.En la MainActivityFragment llamamos al método onClickListener del boton de dicho fragment, creando a su vez un Intent que le pasará los datos a la segunda activity llamada con el metodo startActivityForResult();
+En esta misma clase y fuera del onCreate() sobrescribimos el método onActivityResult() que enviará al constructor de la superclase los parámetros, siempre y cuando el mensaje que viene de la otra activity venga con el mismo CÓDIGO con el que fue enviado.
+3.En la Main2ActivityFragment recogemos el mensaje en un TextView a través del método getIntent() y después llamamos al  método onClickListener del boton de dicho fragment creando un nuevo Intent para devolver un mensaje a la Actividad anterior con el método setResult().
